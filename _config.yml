@@ -370,6 +370,22 @@ papers:
   - layout: paper
     paper-type: inproceedings
     selected: yes
+    year: 2027
+    img: multihopqa2027rag
+    area: "RAG"
+    title: "Do Not Blame Your RAG System: The Multi-Hop QA Benchmarks Need Revision"
+    authors: Jin Chai, Xiaoxiao Ma, Cong Duy Vu Hoang, Yuankai Qi, Jian Yang, Quan Z. Sheng
+    booktitle: Proceedings of the Fifteenth International Conference on Learning Representations (ICLR 2027)
+    venue: conference
+    abstract: >
+      We show that many widely-used multi-hop QA benchmarks used to evaluate Retrieval-Augmented
+      Generation (RAG) systems contain flaws in question construction and gold-answer annotation that
+      understate RAG performance. We analyze these issues systematically and propose revisions to the
+      benchmarks so that evaluation results more accurately reflect true RAG system capability.
+
+  - layout: paper
+    paper-type: inproceedings
+    selected: yes
     year: 2026
     img: clarity2026nl2sql
     area: "NL2SQL"
