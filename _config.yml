@@ -240,6 +240,48 @@ patents:
     authors: "Thanh Long Duong, Mark Edward Johnson, Cong Duy Vu Hoang, Tuyen Quang Pham, Yu-Heng Hong, Vladislavs Dovgalecs, Guy Bashkansky, Jason Eric Black, Andrew David Bleeker, Serge Le Huitouze"
     area: "Dialogue"
   # ---- PATENT APPLICATIONS (newest first) ----
+  - title: "Managing ambiguous date mentions in transforming natural language to a logical form"
+    number: "US Patent App. 19/468,215"
+    year: 2026
+    status: application
+    authors: "Gioacchino Tangari, Cong Duy Vu Hoang, Stephen Andrew McRitchie, Steve Wai-Chun Siu, Dalu Guo, Christopher Mark Broadbent, Thanh Long Duong, Srinivasa Phani Kumar Gadde, Vishal Vishnoi, Kenneth Khiaw Hong Eng, Chandan Basavaraju"
+    area: "NL2SQL"
+  - title: "Preference alignment training for unit test generation"
+    number: "US Patent App. 19/209,419"
+    year: 2026
+    status: application
+    authors: "Thanh Tien Vu, Duc Thien Nguyen, Omid Mohamad Nezami, Prashan Madumal, Yakupitiyage Don Thanuja Samodhye Dharmasiri, Cong Duy Vu Hoang, Meng Chen, Mohammad Mahdi Kazemi Moghaddam, Philip Arthur, Duy Vu, Gioacchino Tangari, Thanh Long Duong"
+    area: "LLM Training"
+  - title: "Preference alignment training with contrastive revisions to improve unit test generation capability"
+    number: "US Patent App. 19/209,277"
+    year: 2026
+    status: application
+    authors: "Omid Mohamad Nezami, Duc Thien Nguyen, Thanh Tien Vu, Prashan Madumal, Philip Arthur, Dai Quoc Nguyen, Yu-Heng Hong, Tuyen Quang Pham, Cong Duy Vu Hoang, Yakupitiyage Don Thanuja Samodhye Dharmasiri, Thanh Long Duong"
+    area: "LLM Training"
+  - title: "Effective data augmentation to improve nl2sql models with large language models"
+    number: "US Patent App. 19/181,689"
+    year: 2026
+    status: application
+    authors: "Gioacchino Tangari, Duy Vu, Steve Wai-Chun Siu, Dalu Guo, Budhaditya Saha, Dai Quoc Nguyen, Varsha Kuppur Rajendra, Nagesh Panyam Chandrasekarasastry, Cong Duy Vu Hoang, Yakupitiyage Don Thanuja Samodhye Dharmasiri, Thanh Long Duong"
+    area: "NL2SQL"
+  - title: "Ai-powered coding assistant with generative model for code development"
+    number: "US Patent App. 19/173,934"
+    year: 2026
+    status: application
+    authors: "Cong Duy Vu Hoang, Yakupitiyage Don Thanuja Samodhye Dharmasiri, Philip Arthur, Thanh Tien Vu, Mohammad Mahdi Kazemi Moghaddam, Meng Chen, Mohammad Najafi, Yu-Heng Hong, Tuyen Quang Pham, Qianyu Feng, Duc Thien Nguyen, Omid Mohammad Nezami, Prashan Madumal, Dai Quoc Nguyen, Thanh Long Duong, Ilker Yasin Kucuk, Ivan Dimitrov Davchev"
+    area: "NL2Code"
+  - title: "Handling database object naming in nl2sql with large language models"
+    number: "US Patent App. 19/086,996"
+    year: 2026
+    status: application
+    authors: "Gioacchino Tangari, Cong Duy Vu Hoang, Duy Vu, Steve Wai-Chun Siu, Dalu Guo, Budhaditya Saha, Dai Quoc Nguyen, Thanh Tien Vu, Yakupitiyage Don Thanuja Samodhye Dharmasiri, Thanh Long Duong"
+    area: "NL2SQL"
+  - title: "Customizable distillation framework for nl2sql with large language models"
+    number: "US Patent App. 19/086,722"
+    year: 2026
+    status: application
+    authors: "Gioacchino Tangari, Cong Duy Vu Hoang, Duy Vu, Steve Wai-Chun Siu, Dalu Guo, Budhaditya Saha, Dai Quoc Nguyen, Thanh Tien Vu, Yakupitiyage Don Thanuja Samodhye Dharmasiri, Thanh Long Duong, Anshuk Pal Chaudhuri, Prabhakara Reddy Munnangi, Subash Kumar Bhamidipati"
+    area: "NL2SQL"
   - title: "Benchmarking and modifying behavioral robustness of text-to-sql models"
     number: "US Patent App. 19/301,535"
     year: 2026
