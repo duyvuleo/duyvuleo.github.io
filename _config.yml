@@ -2,6 +2,18 @@ exclude: ['README.md']
 timezone: AU
 patents:
   # ---- GRANTED PATENTS (newest first) ----
+  - title: "System and method of selective fine-tuning for custom training of a natural language to logical form model"
+    number: "US Patent 12,762,119"
+    year: 2026
+    status: granted
+    authors: "Shivashankar Subramanian, Gioacchino Tangari, Thanh Tien Vu, Cong Duy Vu Hoang, Poorya Zaremoodi, Dalu Guo, Mark Edward Johnson, Thanh Long Duong"
+    area: "NL2SQL"
+  - title: "In-context learning for nl2sql with pattern based retrieval"
+    number: "US Patent 12,743,418"
+    year: 2026
+    status: granted
+    authors: "Nagesh Panyam Chandrasekarasatry, Duy Vu, Gioacchino Tangari, Cong Duy Vu Hoang, Yakupitiyage Don Thanuja Samodhye Dharmasiri, Vladislav Blinov, Thanh Tien Vu, Ying Xu, Thanh Long Duong"
+    area: "NL2SQL"
   - title: "Techniques for efficient encoding in neural semantic parsing systems"
     number: "US Patent 12,699,692"
     year: 2026
