@@ -74,6 +74,19 @@
     </div>
 
     <script>
+    function openPaperModal(id) {
+      var modalEl = document.getElementById(id);
+      if (!modalEl) return;
+      if (!document.querySelector('.modal-backdrop')) {
+        var backdrop = document.createElement('div');
+        backdrop.className = 'modal-backdrop fade in';
+        document.body.appendChild(backdrop);
+      }
+      modalEl.style.display = 'block';
+      modalEl.classList.add('in');
+      modalEl.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modal-open');
+    }
     function closePaperModal(modalEl) {
       if (!modalEl) return;
       modalEl.classList.remove('in');

@@ -35,7 +35,7 @@
     {% if include.paper.area %}<span class="label label-info" style="font-size:0.82em;">{{ include.paper.area }}</span>{% endif %}
     <br/>
     {% if include.paper.abstract %}
-    <a data-toggle="modal" href="#abstract{{ include.paper.img }}" class="label label-default">Abstract</a>
+    <a href="javascript:void(0)" onclick="openPaperModal('abstract{{ include.paper.img }}'); return false;" class="label label-default">Abstract</a>
       <!-- Modal -->
       <div class="modal fade" id="abstract{{ include.paper.img }}" tabindex="-1" role="dialog" aria-hidden="true" onclick="if(event.target===this){closePaperModal(this);}"> <div class="modal-dialog">
           <div class="modal-content">
