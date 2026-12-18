@@ -74,28 +74,12 @@
     </div>
 
     <script>
-    function openPaperModal(id) {
-      var modalEl = document.getElementById(id);
-      if (!modalEl) return;
-      if (!document.querySelector('.modal-backdrop')) {
-        var backdrop = document.createElement('div');
-        backdrop.className = 'modal-backdrop fade in';
-        document.body.appendChild(backdrop);
-      }
-      modalEl.style.display = 'block';
-      modalEl.classList.add('in');
-      modalEl.setAttribute('aria-hidden', 'false');
-      document.body.classList.add('modal-open');
-    }
-    function closePaperModal(modalEl) {
-      if (!modalEl) return;
-      modalEl.classList.remove('in');
-      modalEl.style.display = 'none';
-      modalEl.setAttribute('aria-hidden', 'true');
-      document.body.classList.remove('modal-open');
-      document.querySelectorAll('.modal-backdrop').forEach(function (b) {
-        b.parentNode && b.parentNode.removeChild(b);
-      });
+    function toggleAbstract(link, id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      var isOpen = el.style.display === 'block';
+      el.style.display = isOpen ? 'none' : 'block';
+      link.textContent = isOpen ? 'Abstract' : 'Hide Abstract';
     }
     </script>
     <script>
