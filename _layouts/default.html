@@ -74,6 +74,18 @@
     </div>
 
     <script>
+    function closePaperModal(modalEl) {
+      if (!modalEl) return;
+      modalEl.classList.remove('in');
+      modalEl.style.display = 'none';
+      modalEl.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('modal-open');
+      document.querySelectorAll('.modal-backdrop').forEach(function (b) {
+        b.parentNode && b.parentNode.removeChild(b);
+      });
+    }
+    </script>
+    <script>
     (function () {
       var canvas = document.getElementById('neural-bg');
       var ctx = canvas.getContext('2d');
