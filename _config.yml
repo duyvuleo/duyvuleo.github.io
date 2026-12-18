@@ -618,11 +618,11 @@ papers:
     booktitle-url: 
     doc-url:  https://www.aclweb.org/anthology/U18-1001
     code: https://github.com/duyvuleo/Transformer-DyNet/tree/master/src/research
-    abstract: > 
-      In this work, we investigate whether side information is helpful in the context of neural machine translation (NMT). 
-      We study various kinds of side information, including topical information and personal traits, and then propose different ways of incorporating 
-      these information sources into existing NMT models. 
-      Our experimental results show the benefits of side in- formation in improving the NMT models.
+    abstract: >
+      In this work, we investigate whether side information is helpful in neural machine translation (NMT).
+      We study various kinds of side information, including topical information, personal trait, then propose different ways of incorporating
+      them into the existing NMT models.
+      Our experimental results show the benefits of side information in improving the NMT models.
   - layout: paper
     paper-type: inproceedings
     selected: yes
@@ -635,10 +635,11 @@ papers:
     booktitle-url: 
     doc-url: http://aclweb.org/anthology/W18-2703 
     code: 
-    abstract: > 
+    abstract: >
       We present iterative back-translation, a method for generating increasingly better synthetic parallel data from monolingual
-      data to train neural machine translation systems. We demonstrate improvements in neural machine translation quality in
-      both high and low resourced scenarios, including the best reported BLEU scores for the WMT 2017 German$English tasks.
+      data to train neural machine translation systems. Our proposed method is very simple yet effective and highly applicable in practice.
+      We demonstrate improvements in neural machine translation quality in
+      both high and low resourced scenarios, including the best reported BLEU scores for the WMT 2017 German↔English tasks.
   - layout: paper
     paper-type: inproceedings
     selected: yes
@@ -722,8 +723,8 @@ papers:
     abstract: >
       Recurrent neural network language models (RNNLM) have recently demonstrated vast potential in modelling 
       long-term dependencies for NLP problems, ranging from speech recognition to machine translation. 
-      In this work, we propose methods for conditioning RNNLMs on external side information, 
-      e.g., metadata such as keywords or document title. 
+      In this work, we propose methods for conditioning RNNLMs on external side information,
+      e.g., metadata such as keywords, description, document title or topic headline.
       Our experiments show consistent improvements of RNNLMs using side information over the baselines 
       for two different datasets and genres in two languages. 
       Interestingly, we found that side information in a foreign language can be highly beneficial 
@@ -737,7 +738,7 @@ papers:
     authors: Xuancong Wang, Cong Duy Vu Hoang, Kui Wu, Nina Zhou, Boon Hong Yeo, AiTi Aw, Haizhou Li
     booktitle: Proceedings of the NIST Open Machine Translation Evaluation (OpenMT15)
     booktitle-url: https://www.nist.gov/itl/iad/mig/openmt15-evaluation
-    doc-url: http://www.statmt.org/OSMOSES/i2r.pdf
+    doc-url: https://www.academia.edu/14251433/I2R_Chinese_English_Translation_System_for_OpenMT_2015
     result: ftp://jaguar.ncsl.nist.gov/mt/mt2015/openmt15results.html
     venue: workshop
     abstract: >
@@ -758,8 +759,8 @@ papers:
     title: A Rule-Augmented Statistical Phrase-based Translation System
     authors: Cong Duy Vu Hoang, AiTi Aw, Hong-Nhung Nguyen-Thi
     booktitle: Proceedings of Annual Meeting of the Association for Computational Linguistics (ACL-14) (System Demonstration Track)
-    booktitle-url: acl2014.org/
-    doc-url: http://acl2014.org/acl2014/P14-5/pdf/P14-5013.pdf
+    booktitle-url: https://aclanthology.org/P14-5013/
+    doc-url: https://aclanthology.org/P14-5013/
     venue: conference
     abstract: >
       Interactive or Incremental Statistical Machine Translation (IMT) aims to provide a mechanism 
@@ -822,7 +823,7 @@ papers:
     authors: Cong Duy Vu Hoang, Min-Yen Kan
     booktitle: Proceedings of the 23rd International Conference on Computational Linguistics (COLING) (long)
     booktitle-url: https://nlp.stanford.edu/coling10/full-program.html
-    doc-url: http://dl.acm.org/citation.cfm?id=1944615
+    doc-url: https://aclanthology.org/C10-2049/
     data: https://github.com/duyvuleo/RelatedWorkSummarizationDataset
     venue: conference
     abstract: >
@@ -840,7 +841,7 @@ papers:
     area: "Summarization"
     title: Towards Automated Related Work Summarization
     institution: National University of Singapore
-    doc-url: http://scholarbank.nus.sg/bitstream/handle/10635/20953/HoangCDV.pdf?sequence=1
+    doc-url: https://scholarbank.nus.edu.sg/handle/10635/20953
     slides: 
     latex: 
     abstract: >
